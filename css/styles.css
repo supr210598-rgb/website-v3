@@ -84,6 +84,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .logo__text { font-weight: 800; font-size: 19px; letter-spacing: .02em; color: var(--forest); }
 .logo__text b { color: var(--accent); margin-left: 4px; }
 .logo--light .logo__text { color: #fff; }
+.logo__img { display: block; height: 62px; width: auto; border-radius: 12px; }
+.logo__img--footer { height: 72px; }
 
 .nav { display: flex; gap: 22px; margin-right: auto; }
 .nav a { font-weight: 700; font-size: 15px; white-space: nowrap; color: var(--ink); position: relative; padding: 6px 0; }
