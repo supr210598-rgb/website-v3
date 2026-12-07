@@ -106,4 +106,51 @@ form.addEventListener('submit', async (e) => {
   form.reset();
 });
 
+// ---------- gallery: show more + lightbox ----------
+const moreBtn = document.getElementById('gallery-more');
+moreBtn?.addEventListener('click', () => {
+  document.querySelectorAll('.gallery__item.is-hidden').forEach((el) => el.classList.remove('is-hidden'));
+  moreBtn.parentElement.remove();
+});
+
+const lb = document.getElementById('lightbox');
+if (lb) {
+  const lbImg = document.getElementById('lightbox-img');
+  const lbCap = document.getElementById('lightbox-cap');
+  const links = [...document.querySelectorAll('[data-lightbox]')];
+  let idx = 0;
+
+  const show = (i) => {
+    idx = (i + links.length) % links.length;
+    const a = links[idx];
+    const alt = a.querySelector('img').alt;
+    lbImg.src = a.href;
+    lbImg.alt = alt;
+    lbCap.textContent = `${alt} · ${idx + 1} / ${links.length}`;
+  };
+
+  links.forEach((a, i) => a.addEventListener('click', (e) => {
+    e.preventDefault();
+    show(i);
+    lb.showModal();
+  }));
+  lb.querySelector('[data-lb-close]').addEventListener('click', () => lb.close());
+  lb.querySelector('[data-lb-prev]').addEventListener('click', () => show(idx - 1));
+  lb.querySelector('[data-lb-next]').addEventListener('click', () => show(idx + 1));
+  lb.addEventListener('click', (e) => { if (e.target === lb) lb.close(); });
+  lb.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') show(idx - 1);
+    if (e.key === 'ArrowRight') show(idx + 1);
+  });
+
+  let startX = null;
+  lb.addEventListener('touchstart', (e) => { startX = e.touches[0].clientX; }, { passive: true });
+  lb.addEventListener('touchend', (e) => {
+    if (startX === null) return;
+    const dx = e.changedTouches[0].clientX - startX;
+    if (Math.abs(dx) > 50) show(idx + (dx < 0 ? 1 : -1));
+    startX = null;
+  });
+}
+
 document.getElementById('year').textContent = new Date().getFullYear();
