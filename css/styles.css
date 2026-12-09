@@ -110,8 +110,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   position: relative; overflow: hidden;
   padding: 56px 0 170px;
   background:
-    linear-gradient(90deg, rgba(243,248,234,.97) 0%, rgba(243,248,234,.94) 48%, rgba(243,248,234,.45) 72%, rgba(243,248,234,.1) 100%),
-    url("../images/hero.webp") center 62% / cover no-repeat,
+    linear-gradient(90deg, rgba(243,248,234,.95) 0%, rgba(243,248,234,.88) 42%, rgba(243,248,234,.3) 68%, rgba(243,248,234,0) 100%),
+    url("../images/hero.webp?v=2") center 55% / cover no-repeat,
     #bfe8ec;
 }
 .hero__sky { position: absolute; inset: auto 0 0 0; height: 260px; pointer-events: none; }
@@ -480,7 +480,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .section { padding: 68px 0; }
   .header__actions .btn { display: none; }
   .hero { padding-bottom: 140px; }
-  .hero { background: linear-gradient(180deg, rgba(243,248,234,.93), rgba(243,248,234,.82)), url("../images/hero.webp") center 62% / cover no-repeat, #bfe8ec; }
+  .hero { background: linear-gradient(180deg, rgba(243,248,234,.93), rgba(243,248,234,.82)), url("../images/hero.webp?v=2") center 55% / cover no-repeat, #bfe8ec; }
   .pill { min-width: 104px; height: 60px; font-size: 22px; }
   .pill--wide { font-size: 18px; }
   .stats p { font-size: 16px; }
