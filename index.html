@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Unbounded:wght@500;700;800&display=swap" rel="stylesheet">
   <link rel="icon" href="images/logo.png">
-  <link rel="stylesheet" href="css/styles.css?v=10">
+  <link rel="stylesheet" href="css/styles.css?v=13">
 </head>
 <body>
 
@@ -121,13 +121,33 @@
     <h2 class="section__title">Знайомо?</h2>
     <p class="section__sub">Foont Camp допомагає батькам вирішити те, що непокоїть найчастіше</p>
 
-    <div class="problems__grid">
-      <article class="problem"><svg class="ico"><use href="#i-phone-off"/></svg><p>Дитина годинами сидить у телефоні та гаджетах</p></article>
-      <article class="problem"><svg class="ico"><use href="#i-ball"/></svg><p>Бракує руху та фізичної активності</p></article>
-      <article class="problem"><svg class="ico"><use href="#i-users"/></svg><p>Мало живого спілкування з однолітками</p></article>
-      <article class="problem"><svg class="ico"><use href="#i-star"/></svg><p>Сором’язливість, невпевненість, мало самостійності</p></article>
-      <article class="problem"><svg class="ico"><use href="#i-sun"/></svg><p>Незрозуміло, чим зайняти дитину на канікулах</p></article>
-      <article class="problem"><svg class="ico"><use href="#i-heart"/></svg><p>Батькам теж потрібен час для себе та відпочинку</p></article>
+    <div class="problems__layout">
+      <div class="problems__grid">
+        <article class="problem"><svg class="ico"><use href="#i-phone-off"/></svg><p>Дитина годинами сидить у телефоні та гаджетах</p></article>
+        <article class="problem"><svg class="ico"><use href="#i-ball"/></svg><p>Бракує руху та фізичної активності</p></article>
+        <article class="problem"><svg class="ico"><use href="#i-users"/></svg><p>Мало живого спілкування з однолітками</p></article>
+        <article class="problem"><svg class="ico"><use href="#i-star"/></svg><p>Сором’язливість, невпевненість, мало самостійності</p></article>
+        <article class="problem"><svg class="ico"><use href="#i-sun"/></svg><p>Незрозуміло, чим зайняти дитину на канікулах</p></article>
+        <article class="problem"><svg class="ico"><use href="#i-heart"/></svg><p>Батькам теж потрібен час для себе та відпочинку</p></article>
+      </div>
+
+      <a class="poster" href="images/early-booking.webp" target="_blank" rel="noopener" aria-label="Відкрити афішу раннього бронювання у повному розмірі">
+        <img src="images/early-booking.webp" width="1079" height="1280" loading="lazy"
+             alt="Раннє бронювання Foont Camp, літні зміни 2027: 17 000 грн замість 18 500 грн до 31 січня, передоплата 3 000 грн. Зміни 14–21 червня, 4–11 липня, 15–21 серпня. Кількість місць обмежена — 30.">
+        <span class="poster__zoom">Натисніть, щоб збільшити</span>
+      </a>
+
+      <div class="promo">
+        <p class="promo__label">Раннє бронювання · літо 2027</p>
+        <p class="promo__price"><s>18 500 грн</s> <b>17 000 грн</b> <span>до 31 січня</span></p>
+        <ul class="promo__dates">
+          <li>14–21 червня</li>
+          <li>4–11 липня</li>
+          <li>15–21 серпня</li>
+        </ul>
+        <p class="promo__note">Передоплата 3 000 грн · кількість місць обмежена — 30</p>
+        <a href="#booking" class="btn btn--accent">Забронювати зі знижкою</a>
+      </div>
     </div>
   </div>
 </section>
