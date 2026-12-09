@@ -195,6 +195,19 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .tag--light { background: rgba(255,255,255,.18); color: #fff; }
 
+/* brand-style title (as in logo) */
+.brand-title { margin: 0 auto; max-width: 900px; text-align: center; font-family: "Rubik", var(--head); line-height: 1.12; }
+.brand-title__name { display: block; padding: .12em 0 .2em; font-size: clamp(50px, 7vw, 88px); font-weight: 900; letter-spacing: .01em; transform: rotate(-2deg); }
+.brand-word { position: relative; z-index: 0; display: inline-block; padding: 0 .04em; color: #fff; -webkit-text-stroke: .2em #fff; }
+.brand-word::before, .brand-word::after { content: attr(data-text); position: absolute; inset: 0; padding: inherit; }
+.brand-word::before { z-index: 1; -webkit-text-stroke: 0;
+  background: linear-gradient(180deg, #ffe45c 0%, #ffb321 48%, #ff7a12 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent; }
+.brand-word--camp::before { background-image: linear-gradient(180deg, #9be6ff 0%, #3eaaf6 50%, #1564d6 100%); }
+.brand-word::after { z-index: -1; color: #6b2a06; -webkit-text-stroke: .34em #6b2a06; transform: translateY(.07em); filter: drop-shadow(0 .06em .08em rgba(13,42,31,.3)); }
+.brand-word--camp::after { color: #0d2f6e; -webkit-text-stroke-color: #0d2f6e; }
+.brand-title__text { display: block; margin-top: 14px; font-size: clamp(24px, 2.7vw, 38px); font-weight: 800; color: var(--forest-ink); text-wrap: balance; }
+
 /* problems */
 .problems__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 48px; }
 .problem {
